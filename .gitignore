@@ -27,7 +27,6 @@ dist/
 .streamlit/secrets.toml
 
 # Project outputs
-outputs/
 reports/
 figures/
 *.log

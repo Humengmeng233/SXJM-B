@@ -1,0 +1,136 @@
+﻿文件,字段,行数,缺失数,缺失率,0值数,0值率,年份范围,缺失年份_至2025,处理建议
+outputs/converted_data/csv/GPR_COUNTRIES.csv,Date,440,0,0.0,0,0.0,1985-2021,"2022,2023,2024,2025",无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_TURKEY,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_MEXICO,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_KOREA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_RUSSIA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_INDIA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_BRAZIL,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_CHINA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_INDONESIA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_SAUDI_ARABIA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_SOUTH_AFRICA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_ARGENTINA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_COLOMBIA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_VENEZUELA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_THAILAND,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_UKRAINE,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_ISRAEL,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_MALAYSIA,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_PHILIPPINES,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_COUNTRIES.csv,GPR_HONG_KONG,440,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_HISTORICAL.csv,年,1474,0,0.0,0,0.0,1899-2021,"2022,2023,2024,2025",无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_HISTORICAL.csv,月,1474,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_HISTORICAL.csv,历史地缘政治风险,1474,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_HISTORICAL.csv,历史地缘政治风险-威胁,1474,0,0.0,1,0.0006784260515603799,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_HISTORICAL.csv,历史地缘政治风险-行为,1474,0,0.0,1,0.0006784260515603799,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_HISTORICAL.csv,原始历史地缘政治风险,1474,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_HISTORICAL.csv,原始历史地缘政治风险-威胁,1474,0,0.0,1,0.0006784260515603799,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_HISTORICAL.csv,原始历史地缘政治风险-行为,1474,0,0.0,1,0.0006784260515603799,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_WORDS.csv, 日期,420,0,0.0,0,0.0,1985-2019,"2020,2021,2022,2023,2024,2025",无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_WORDS.csv,地缘政治威胁,420,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_WORDS.csv,核威胁,420,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_WORDS.csv,战争威胁,420,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_WORDS.csv,恐怖威胁,420,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_WORDS.csv,战争行为,420,0,0.0,2,0.004761904761904762,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_WORDS.csv,恐怖行为,420,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,日期,446,2,0.004484304932735426,0,0.0,1985-2021,"2022,2023,2024,2025",低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险-威胁,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险-行为,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险-广义,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险-狭义,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险-原始,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险-原始威胁,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险-原始行为,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险-原始广义,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/GPR_地缘政治风险指数.csv,地缘政治风险-原始狭义,446,4,0.008968609865470852,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/提氦成本.csv,项目,29,0,0.0,0,0.0,,,疑似费用层级或汇总行，优先按项目结构核算，不直接均值填补。
+outputs/converted_data/csv/提氦成本.csv,美元,29,6,0.20689655172413793,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/氦气产量.csv,年份,29,0,0.0,0,0.0,1994-2022,"2023,2024,2025",无明显缺失，保留原值。
+outputs/converted_data/csv/氦气产量.csv,中国产量(万方),29,1,0.034482758620689655,19,0.6551724137931034,,,0 多数表示未投产或无产量，保留；孤立缺失值再按邻近年份或外部背景补齐。
+outputs/converted_data/csv/氦气产量.csv,俄罗斯产量(万方),29,0,0.0,7,0.2413793103448276,,,0 多数表示未投产或无产量，保留；孤立缺失值再按邻近年份或外部背景补齐。
+outputs/converted_data/csv/氦气产量.csv,前苏联产量(万方),29,0,0.0,22,0.7586206896551724,,,0 多数表示未投产或无产量，保留；孤立缺失值再按邻近年份或外部背景补齐。
+outputs/converted_data/csv/氦气产量.csv,加拿大产量(万方),29,0,0.0,21,0.7241379310344828,,,0 多数表示未投产或无产量，保留；孤立缺失值再按邻近年份或外部背景补齐。
+outputs/converted_data/csv/氦气产量.csv,卡塔尔产量(万方),29,0,0.0,11,0.3793103448275862,,,0 多数表示未投产或无产量，保留；孤立缺失值再按邻近年份或外部背景补齐。
+outputs/converted_data/csv/氦气产量.csv,波兰产量(万方),29,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/氦气产量.csv,美国产量(万方),29,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/氦气产量.csv,阿尔及利亚产量(万方),29,0,0.0,1,0.034482758620689655,,,0 多数表示未投产或无产量，保留；孤立缺失值再按邻近年份或外部背景补齐。
+outputs/converted_data/csv/氦气产量.csv,澳大利亚产量(万方),29,0,0.0,18,0.6206896551724138,,,0 多数表示未投产或无产量，保留；孤立缺失值再按邻近年份或外部背景补齐。
+outputs/converted_data/csv/氦气产量.csv,全球总和产量(万方),29,10,0.3448275862068966,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/氦气市场价格.csv,,0,0,1.0,0,0.0,,,空表或图片表，不能直接建模；优先使用图片摘录或其他结构化表。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 0,29,5,0.1724137931034483,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 1,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 2,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 3,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 4,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 5,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 6,29,29,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 7,29,29,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 8,29,5,0.1724137931034483,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 9,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 10,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 11,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 12,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气海关进口数据.csv,Unnamed: 13,29,7,0.2413793103448276,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气消费量.csv,年份,8,0,0.0,0,0.0,2015-2022,"2023,2024,2025",无明显缺失，保留原值。
+outputs/converted_data/csv/氦气消费量.csv,中国消费量(万方)（来源共研网）,8,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/氦气进口价格.csv,Unnamed: 0,10,0,0.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气进口价格.csv,Unnamed: 1,10,0,0.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/氦气进口价格.csv,Unnamed: 2,10,0,0.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/测试数据.csv,类型,16,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/测试数据.csv,名称,16,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/测试数据.csv,值,16,4,0.25,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/测试数据.csv,单位,16,4,0.25,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/测试数据.csv,说明,16,12,0.75,0,0.0,,,缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/生产模式和生产最大能力.csv,提氦厂名称,69,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/生产模式和生产最大能力.csv,提氦项目名称,69,36,0.5217391304347826,0,0.0,,,缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/生产模式和生产最大能力.csv,氦气厂生产状态,69,6,0.08695652173913043,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/生产模式和生产最大能力.csv,投产时间,69,20,0.2898550724637681,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/生产模式和生产最大能力.csv,氦气产能(万方/年),69,5,0.07246376811594203,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/生产模式和生产最大能力.csv,提氦工艺,69,23,0.3333333333333333,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/生产模式和生产最大能力.csv,原料类型,69,3,0.043478260869565216,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/生产模式和生产最大能力.csv,项目投资(万元),69,65,0.9420289855072463,0,0.0,,,缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/生产模式和生产最大能力.csv,提氦设施投资(万元),69,41,0.5942028985507246,0,0.0,,,缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/运输路线.csv,序号,6,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/运输路线.csv,起始国家,6,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/运输路线.csv,起始港,6,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/运输路线.csv,目的国家,6,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/运输路线.csv,目的港,6,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/运输路线.csv,运费单价(美元),6,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/运输路线.csv,运费总价(美元),6,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/运输路线.csv,里程(海里),6,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/运输路线.csv,运输：节（kn）,6,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/converted_data/csv/需求量与产量.csv,年分,31,9,0.2903225806451613,0,0.0,2014-2020,"2021,2022,2023,2024,2025",低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/需求量与产量.csv,全球需求产量（亿方）,31,9,0.2903225806451613,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/需求量与产量.csv,全球产量（亿方）,31,9,0.2903225806451613,0,0.0,,,低到中等缺失，按变量含义采用插值、分组中位数或趋势外推。
+outputs/converted_data/csv/需求量与产量.csv,Unnamed: 3,31,23,0.7419354838709677,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/需求量与产量.csv,Unnamed: 4,31,31,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/需求量与产量.csv,Unnamed: 5,31,31,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/需求量与产量.csv,Unnamed: 6,31,31,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/需求量与产量.csv,Unnamed: 7,31,31,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/需求量与产量.csv,Unnamed: 8,31,31,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/需求量与产量.csv,年份,31,23,0.7419354838709677,0,0.0,2015-2022,"2023,2024,2025",缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/需求量与产量.csv,美国消费量(万方),31,23,0.7419354838709677,0,0.0,,,缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/需求量与产量.csv,中国消费量(万方),31,23,0.7419354838709677,0,0.0,,,缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/需求量与产量.csv,Unnamed: 12,31,31,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/需求量与产量.csv,Unnamed: 13,31,31,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/需求量与产量.csv,Unnamed: 14,31,31,1.0,0,0.0,,,结构空列或分隔列，不作为建模变量。
+outputs/converted_data/csv/需求量与产量.csv,年份.1,31,21,0.6774193548387096,0,0.0,2013-2022,"2023,2024,2025",缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/需求量与产量.csv,中国产量(万方),31,22,0.7096774193548387,0,0.0,,,缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/需求量与产量.csv,美国产量(万方),31,21,0.6774193548387096,0,0.0,,,缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/converted_data/csv/需求量与产量.csv,全球总和产量(万方),31,21,0.6774193548387096,0,0.0,,,缺失率较高，原则上不作为核心解释变量；必要时回源核查或做情景分析。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,阈值,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,年份标签,40,0,0.0,0,0.0,2015-2024,2025,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,年份,40,0,0.0,0,0.0,2015-2024,2025,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,时期,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,进出口,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,重量_kg,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,体积_m3,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,人民币,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,美元,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,人民币_元每m3,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,美元_美元每m3,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,人民币_元每kg,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,美元_美元每kg,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
+outputs/processed_data/氦气海关进出口数据_清洗长表.csv,来源工作表,40,0,0.0,0,0.0,,,无明显缺失，保留原值。
